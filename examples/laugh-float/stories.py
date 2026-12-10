@@ -6,7 +6,7 @@ P1 = [
     ("hero", "My teacher laughed so hard... she taught math from the ceiling."),
     ("hero", "The mayor laughed at his own speech... and floated away."),
     ("side", "Up, up, hooray!"),
-    ("hero", "Joke three... I laughed at my birthday... and took the cake with me."),
+    ("hero", "I laughed at my birthday... and took the cake with me."),
     ("hero", "Everyone floated. Best town ever."),
     ("hero", "Then... a heavy shadow fell over the town."),
     ("hero", "Sir Gravel stomped in... dragging a giant anchor."),

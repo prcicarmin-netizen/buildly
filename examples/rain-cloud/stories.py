@@ -3,7 +3,7 @@ P1 = [
     ("hero", "Because in this town... when you feel sad, it rains on you. Just you."),
     ("hero", "I'm Noa. And this little cloud... is Drizzle."),
     ("side", "Puddle party!"),
-    ("hero", "Joke one... I hid him under a hat. Now the hat has a pond."),
+    ("hero", "I hid him under a hat. Now the hat has a pond."),
     ("hero", "My desk at school grew a mushroom."),
     ("side", "Puddle party!"),
     ("hero", "My birthday cake... turned into soup."),
