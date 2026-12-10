@@ -20,9 +20,13 @@ Public file links used by the upload tasks:
 2. **Invent the story** (read `STORIES.md` first; pick a rule and cast not used before). Format:
    - "In this town..." world with ONE weird, funny, visual rule. Original cast only: a first-person hero (narrator), a cute
      sidekick with a short catchphrase, and a villain who shows up in the middle. No existing characters, brands or creators.
-   - Warm, empathic tone with real jokes. Part 1: hook line, rule explained fast, three escalating jokes ("Joke one..."),
-     villain arrives, big comeback, cliffhanger last line. Part 2: one-line recap, continues the cliffhanger, clues or
-     escalation, emotional turn, win, new cliffhanger.
+   - Warm, empathic tone with real jokes. Part 1: hook line, rule explained fast, three escalating funny moments, villain
+     arrives, big comeback, cliffhanger last line. Part 2: one-line recap, continues the cliffhanger, escalation, emotional turn,
+     win, new cliffhanger.
+   - **Never count or label the beats.** No "Joke one/two/three", "Plan one", "Clue one", "Step one", "Problem one", "First...
+     Second... Third..." and the like (the user finds it makes the videos worse). Tell each moment directly, as a little scene:
+     "So I tried a hat... now my hat has a pond." / "At school, my desk grew a mushroom." Keep the build-up through
+     escalation and timing, not through numbering.
    - 20 to 24 short lines per part, first person, "..." for pauses, no ALL-CAPS words, numbers written as words.
      The sidekick's catchphrase appears as its own line at least three times per part.
    - Write `/home/claude/today/stories.py` with `P1 = [("hero", "..."), ("side", "Catchphrase!"), ...]` and `P2 = [...]`
