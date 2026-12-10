@@ -50,8 +50,11 @@ Public file links used by the upload tasks:
 9. **Publish the files** to branch `shorts-videos`. Make a fresh orphan commit holding `part1.mp4`, `part2.mp4` and
    `meta.json`, then `git push -f origin shorts-videos`. `meta.json`:
    `{"date": "YYYY-MM-DD", "parts": {"1": {"file": "part1.mp4", "title": "...", "description": "...", "tags": [...]}, "2": {...}}}`.
-   Title: under 70 characters, ends with " (Part 1) #shorts". Description: a one-line TikTok-style caption, a blank line,
-   then 5 hashtags. Tags: 5 to 8 plain words.
+   **Title, description and hashtags** follow `HASHTAGS.md` (rules from an analysis of 37 top story Shorts in this genre on
+   2026-12-10). Short version: the title is the hook, "In This Town, <rule>" + an emoji, then " (Part 1) #shorts". The description is
+   a one-line hook caption, a blank line, then exactly 5 hashtags in this order: #inthistown #animation #storytime
+   #<one story-topic tag> #shorts. Tags: 8 to 12 search phrases (see HASHTAGS.md). Never #roblox, #rblx or other brand,
+   game or creator tags. These videos aren't Roblox content, and misleading tags break YouTube's spam rules.
 10. Append today's story to `STORIES.md` (date, title, rule, cast, catchphrase) on branch `shorts-engine` and push.
 11. If anything fails and can't be fixed, don't push half-finished files. Tell the user what broke with `PushNotification`
     or `SendUserMessage`.
