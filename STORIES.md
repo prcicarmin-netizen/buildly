@@ -5,3 +5,4 @@
 - 2026-12-09: Invisible When Nervous (when you get nervous, you turn invisible). Ruby, Spark the firefly ("Shine on!"), Baron Blackout and his runaway shadow. Parts 1 and 2.
 - 2026-12-10: When You Laugh, You Float (when you laugh, you float). Theo, Bounce the round bird who cannot fly ("Up, up, hooray!"), Sir Gravel with iron boots and anchors. Parts 1 and 2.
 - 2026-12-11: Angry Shrink (when you get angry, you shrink; the villain grows instead). Lucy, Puff the hedgehog ("Deep breath!"), Mister Grumble the tall man with a bulb horn. Parts 1 and 2.
+- 2026-12-12: Hiccup Teleport (every time you hiccup, you teleport). Ivy, Zoom the slowest snail with racing goggles ("Hold on tight!"), Captain Boo the lonely bus driver who scares hiccups away. Parts 1 and 2.
