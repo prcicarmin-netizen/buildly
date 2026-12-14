@@ -20,6 +20,7 @@ OVERRIDE = {
     'theo': 'θˈiO', 'snorted': 'snˈɔɹɾᵻd', 'stomped': 'stˈɔmpt',
     'hiccupped': 'hˈɪkəpt', 'teleported': 'tˈɛləpˌɔɹɾᵻd',
     'mia': 'mˈiə', 'babies': 'bˈAbiz', 'tock': 'tˈɑk',
+    'tummies': 'tˈʌmiz', 'sprinkled': 'spɹˈɪŋkəld', 'achoo': 'ɑʧˈu',
 }
 PUNCT = {'...': '…', '.': '.', ',': ',', '!': '!', '?': '?', ':': ':', ';': ';'}
 
