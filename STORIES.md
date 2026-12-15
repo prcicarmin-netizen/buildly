@@ -8,3 +8,4 @@
 - 2026-12-12: Hiccup Teleport (every time you hiccup, you teleport). Ivy, Zoom the slowest snail with racing goggles ("Hold on tight!"), Captain Boo the lonely bus driver who scares hiccups away. Parts 1 and 2.
 - 2026-12-13: Yawn Sleep (when you yawn, everyone around you falls asleep). Mia, Fluff the sheep who has never slept ("Sweet dreams!"), Mister Clang with a giant alarm clock on his back who never sleeps. Parts 1 and 2.
 - 2026-12-14: Tummy Roar (when your tummy growls, it roars like a real lion). Ollie, Crumb the toast slice ("Snack attack!"), Baron Gobble with a giant fork and a bottomless belly who eats alone. Parts 1 and 2.
+- 2026-12-15: Lying Hair (when you tell a lie, your hair grows). Zoe, Pinch the hairdresser crab ("Snip snap!"), Duke Fib with a tower of golden hair who lies because kids called him boring. Parts 1 and 2.

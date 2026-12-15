@@ -21,6 +21,7 @@ OVERRIDE = {
     'hiccupped': 'hˈɪkəpt', 'teleported': 'tˈɛləpˌɔɹɾᵻd',
     'mia': 'mˈiə', 'babies': 'bˈAbiz', 'tock': 'tˈɑk',
     'tummies': 'tˈʌmiz', 'sprinkled': 'spɹˈɪŋkəld', 'achoo': 'ɑʧˈu',
+    'zoe': 'zˈOi', 'listened': 'lˈɪsᵊnd', 'belonged': 'bəlˈɔŋd', 'swallowed': 'swˈɑlOd',
 }
 PUNCT = {'...': '…', '.': '.', ',': ',', '!': '!', '?': '?', ':': ':', ';': ';'}
 
