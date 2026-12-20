@@ -17,7 +17,7 @@ SR = 24000
 OVERRIDE = {
     'a': 'ɐ', 'the': 'ðə', 'opened': 'ˈOpənd', 'floated': 'flˈOɾᵻd',
     'noa': 'nˈOə', "noa's": 'nˈOəz', 'drizzle': 'dɹˈɪzᵊl', 'mildew': 'mˈɪldˌu', 'gobbled': 'ɡˈɑbəld', 'fireflies': 'fˈIəɹflˌIz',
-    'theo': 'θˈiO', 'snorted': 'snˈɔɹɾᵻd', 'stomped': 'stˈɔmpt',
+    'shushed': 'ʃˈʊʃt', 'theo': 'θˈiO', 'snorted': 'snˈɔɹɾᵻd', 'stomped': 'stˈɔmpt',
     'hiccupped': 'hˈɪkəpt', 'teleported': 'tˈɛləpˌɔɹɾᵻd',
     'mia': 'mˈiə', 'babies': 'bˈAbiz', 'tock': 'tˈɑk',
     'tummies': 'tˈʌmiz', 'sprinkled': 'spɹˈɪŋkəld', 'achoo': 'ɑʧˈu',
