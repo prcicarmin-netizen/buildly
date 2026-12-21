@@ -24,6 +24,7 @@ OVERRIDE = {
     'nico': 'nˈikO', 'donuts': 'dˈOnˌʌts', 'waited': 'wˈAɾᵻd', 'lived': 'lˈɪvd',
     'bee': 'bˈi', 'utiful': 'juɾəfəl',
     'remembered': 'ɹᵻmˈɛmbəɹd', 'fluffles': 'flˈʌfəlz',
+    'fries': 'fɹˈIz', 'noticed': 'nˈOɾᵻst', 'read': 'ɹˈɛd',
     'zoe': 'zˈOi', 'listened': 'lˈɪsᵊnd', 'belonged': 'bəlˈɔŋd', 'swallowed': 'swˈɑlOd',
 }
 PUNCT = {'...': '…', '.': '.', ',': ',', '!': '!', '?': '?', ':': ':', ';': ';'}
