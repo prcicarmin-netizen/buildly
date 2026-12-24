@@ -15,6 +15,7 @@ INPUTS = {i.name: i for i in SESS.get_inputs()}
 SR = 24000
 
 OVERRIDE = {
+    'kai': 'kˈI', 'shouted': 'ʃˈWɾᵻd',
     'a': 'ɐ', 'the': 'ðə', 'opened': 'ˈOpənd', 'floated': 'flˈOɾᵻd',
     'noa': 'nˈOə', "noa's": 'nˈOəz', 'drizzle': 'dɹˈɪzᵊl', 'mildew': 'mˈɪldˌu', 'gobbled': 'ɡˈɑbəld', 'fireflies': 'fˈIəɹflˌIz',
     'shushed': 'ʃˈʊʃt', 'theo': 'θˈiO', 'snorted': 'snˈɔɹɾᵻd', 'stomped': 'stˈɔmpt',
